@@ -2,9 +2,9 @@
 // https://docs.swift.org/swift-book
 import Foundation
 
-struct Person {
-    let name: String
-    let age: Int
+public struct Person {
+   public let name: String
+   public let age: Int
 }
 
 
